@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="praktikum_pertemuan_1" id="76311012-A391-ACD9-487C-AF634CB3AFD4" version="3.5">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 06:35:21 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>76311012-A391-ACD9-487C-AF634CB3AFD4</designId>
+</OSDM_Design>

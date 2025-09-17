@@ -1,0 +1,108 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="73ACF83F-A941-86F5-3FDD-BB571C937C28" name="laporan_keuangan">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:32:05 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_laporan" id="813ED5C9-F558-2212-6021-BBBD8AA10263">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:32:14 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>13 CHAR</dataTypeSize>
+<ownDataTypeParameters>13 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bulan" id="8F4A4EC9-3134-FF15-E045-67C05933CD8B">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:32:29 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>9 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tahun" id="34C0D6A9-EC2F-3400-5828-1A86E96D17AE">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:34:29 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>4 CHAR</dataTypeSize>
+<ownDataTypeParameters>4 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pemasukan" id="12A855E2-9AD3-9265-15F4-288DDF74F74E">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:34:46 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pengeluaran" id="2CD3AAD8-AE7D-2A49-9D24-5F7D05790F31">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:35:05 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="keuntungan" id="9C7192E3-D7AC-ACD2-0A13-AC5DCC75BAB0">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:35:15 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="77F70306-A2F3-29D8-371E-AF9FAB62E960" name="laporan_keuangan PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:32:27 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>813ED5C9-F558-2212-6021-BBBD8AA10263</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
