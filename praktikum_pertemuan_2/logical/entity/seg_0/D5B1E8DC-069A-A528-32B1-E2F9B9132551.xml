@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D5B1E8DC-069A-A528-32B1-E2F9B9132551" name="pendampingan_umkm">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 07:32:51 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_umkm" id="205F4809-5B98-2951-B0F8-066317EABE80">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 07:34:25 UTC</createdTime>
+<generatorID>8E429885-FFD3-D3DB-F8D4-14B352EF90E0</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<referedAttribute>2E981BEF-34B7-33DB-9D54-19F68826261E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_program" id="A2BA687E-2337-F63F-8274-1B6C6DF5713B">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 07:35:16 UTC</createdTime>
+<generatorID>20C0A0D6-6E99-70E2-A7CB-8F1C124B310E</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<referedAttribute>5D52F508-7720-B983-BD94-CF7F3D41F006</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>13 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="389A19E2-5CFF-3B61-0968-5835F1091C78" name="pendampingan_umkm PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 07:37:53 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>205F4809-5B98-2951-B0F8-066317EABE80</attributeRef>
+<attributeRef>A2BA687E-2337-F63F-8274-1B6C6DF5713B</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="852C0F69-4EBA-C707-24B0-9601A13B9E97" mainViewID="B1671C89-EE3D-805D-920B-13CBD5F11359">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 06:35:21 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_1</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

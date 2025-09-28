@@ -1,0 +1,37 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2DAC4DE6-7F03-1889-1093-6D03E88A7D58" name="pembeli_dalam_desa">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>ADFB5894-D871-D207-BC94-5AE1D0797C0B</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pembeli_dalam_desa_ID" id="8E97EEAA-9EAF-1279-D03D-1805F9A67D94">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0C4FB972-1FA9-98D1-97D5-291360CB4BB1" name="pembeli_dalam_desa_PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="8E97EEAA-9EAF-1279-D03D-1805F9A67D94"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

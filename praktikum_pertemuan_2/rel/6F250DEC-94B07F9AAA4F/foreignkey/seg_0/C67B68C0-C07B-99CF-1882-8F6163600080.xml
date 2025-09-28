@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C67B68C0-C07B-99CF-1882-8F6163600080" containerWithKeyObject="CCFB5C7D-93A8-33A8-1A35-32B7231C2469" localFKIndex="F38A8D9B-9F81-EED3-66CD-E4936405DA45" name="pelaku_umkm_penduduk_FK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>80F5A194-4283-C5F5-3E98-66A8688918CA</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<referredTableLongName>penduduk</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>924B1C3A-4140-6ABC-039F-144D14E07773</referredTableID>
+<keyObject>A81E4CE2-FEC8-9915-92F5-99063E158C2A</keyObject>
+<referredKeyID>A81E4CE2-FEC8-9915-92F5-99063E158C2A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>NIK</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

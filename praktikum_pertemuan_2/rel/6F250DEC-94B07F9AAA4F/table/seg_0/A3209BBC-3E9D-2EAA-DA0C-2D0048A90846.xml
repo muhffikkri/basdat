@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A3209BBC-3E9D-2EAA-DA0C-2D0048A90846" name="program_pendampingan">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>76790824-EEE2-2544-2AA2-2AC0CB3443E3</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<abbreviation>program_pendampingan</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_program" id="95DA370F-149D-8A3F-AB0B-BC838757B2A1">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>5D52F508-7720-B983-BD94-CF7F3D41F006</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>13 CHAR</dataTypeSize>
+<ownDataTypeParameters>13 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nama" id="554EFD85-4A6C-D939-0C73-9314692EFF60">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>CF4399F5-CECF-9718-EB41-6962A12328EB</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="jenis" id="F7E00D88-E82A-A250-0684-D2DDAD4C9C6D">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>DA5F705B-7C44-6F86-E12E-06780782F94D</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tanggal_mulai" id="E0BBD326-E609-4D0D-E93B-FF3656DA5837">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>D74E5E79-729B-ACCC-6D02-99244CD26711</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tanggal_selesai" id="E167A5DC-6142-0202-AD13-A461FB9A8F5B">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>5F07A434-DC26-059A-42D3-383C2C4E7C32</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C1F609A2-6934-12C3-45E1-08CB8CD97C5E" name="program_pendampingan_PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>94179074-A833-654E-B4CC-F30B90FA1A37</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="95DA370F-149D-8A3F-AB0B-BC838757B2A1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BA197D38-6EA4-4626-E45A-F8399E862B35" containerWithKeyObject="A0C03B20-EBB4-25B6-AEE3-1DD4DA3B97BE" localFKIndex="955195A5-5059-DEDE-EE7B-26A820B7372D" name="transaksi_pembeli_luar_desa_FK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>A5034493-75D2-58C4-7262-3E3D012D9FEE</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<referredTableLongName>pembeli_luar_desa</referredTableLongName>
+<arc>67048A9B-8CA9-D3BE-1A4D-C33F6B1CDF8B</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6A390924-C21C-1839-366F-0C415A501C7F</referredTableID>
+<keyObject>15A2B0B2-7F26-228C-8793-6CEA4ECE9251</keyObject>
+<referredKeyID>15A2B0B2-7F26-228C-8793-6CEA4ECE9251</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>pembeli_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

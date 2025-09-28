@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F5386BA7-2DF8-D6E0-2E94-91BF64F20000" containerWithKeyObject="96CAA6B4-3A01-73E1-74C4-E56ADD5D752A" localFKIndex="F6F48A63-DEA5-6050-8659-F1C841941E06" name="umkm_produk_FK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>A51825B7-B5CD-3EA3-ACAB-0859C67CDFB7</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<referredTableLongName>produk</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2BB10500-60A9-8329-EFD8-77DA7C418F37</referredTableID>
+<keyObject>44157B56-0762-5599-62B8-13F0E2ED2605</keyObject>
+<referredKeyID>44157B56-0762-5599-62B8-13F0E2ED2605</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>id_produk</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

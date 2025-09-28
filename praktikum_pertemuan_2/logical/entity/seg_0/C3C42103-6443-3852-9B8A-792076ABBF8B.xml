@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C3C42103-6443-3852-9B8A-792076ABBF8B" name="produk">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:18:32 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<shortName>produk</shortName>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_produk" id="776EA604-6EDF-6663-588D-2FC6D6E46549">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:18:44 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama" id="F464AB6F-FFD5-3818-0600-02AA3D5531AD">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:19:28 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="kategori" id="707DD4DB-275A-ACE0-1ABF-3B870A1D656A">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:19:49 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="harga" id="AA6970EA-2E8C-A314-0B92-0A5B2869F786">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:20:03 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="stok" id="DBEDC3EC-9717-6ADB-7800-3B9193DC6ABF">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:20:17 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EF55B83F-DFA6-0ADB-4D96-9BD547E5FB41" name="produk PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-15 07:19:00 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>776EA604-6EDF-6663-588D-2FC6D6E46549</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

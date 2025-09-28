@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6C2EBBCD-D176-0C7F-BFFD-00BE89B5E265" name="laporan_keuangan">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>73ACF83F-A941-86F5-3FDD-BB571C937C28</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_laporan" id="193FAA4E-91EC-624D-9ACE-B6E727513E2D">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>813ED5C9-F558-2212-6021-BBBD8AA10263</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>13 CHAR</dataTypeSize>
+<ownDataTypeParameters>13 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="bulan" id="33F76AD2-CF3F-7B10-9EC6-473432EB5C28">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>8F4A4EC9-3134-FF15-E045-67C05933CD8B</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>9 CHAR</dataTypeSize>
+<ownDataTypeParameters>9 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tahun" id="D2DA59EF-3450-C65E-DF33-9C0DD6F96952">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>34C0D6A9-EC2F-3400-5828-1A86E96D17AE</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>4 CHAR</dataTypeSize>
+<ownDataTypeParameters>4 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pemasukan" id="6D722F3E-4701-C523-CB60-64E8CEE8D736">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>12A855E2-9AD3-9265-15F4-288DDF74F74E</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pengeluaran" id="B7DE2C1D-FC94-3DB9-0BFA-20FAD586E744">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>2CD3AAD8-AE7D-2A49-9D24-5F7D05790F31</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="keuntungan" id="972E8482-1B0A-EC8B-691A-E648B923144A">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>9C7192E3-D7AC-ACD2-0A13-AC5DCC75BAB0</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT043</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="umkm_id_umkm" id="371DF020-3637-36C5-803B-968566856418">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>A240B245-6916-C04D-BCA8-5092214AB1CB</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="621F4708-A016-ACAB-A62C-FBABBA53F151" referredColumn="6491DBB0-D018-71A4-6AC5-6974BC09F494"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F3367023-A0AB-A049-D7C1-85F310464C33" name="laporan_keuangan_PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>77F70306-A2F3-29D8-371E-AF9FAB62E960</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="193FAA4E-91EC-624D-9ACE-B6E727513E2D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CC169FAC-870A-91F6-351F-265C477810D6" name="laporan_keuangan_umkm_FK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>C05CF8B1-A7B5-8C26-5A5C-061F7D04AABF</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="371DF020-3637-36C5-803B-968566856418"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

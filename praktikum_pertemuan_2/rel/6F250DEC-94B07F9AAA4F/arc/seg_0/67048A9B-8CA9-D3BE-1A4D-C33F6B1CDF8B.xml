@@ -1,0 +1,12 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="67048A9B-8CA9-D3BE-1A4D-C33F6B1CDF8B" name="Arc_1">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<mandatory>false</mandatory>
+<table>A0C03B20-EBB4-25B6-AEE3-1DD4DA3B97BE</table>
+<fkeys>
+<fkeyID>BA197D38-6EA4-4626-E45A-F8399E862B35</fkeyID>
+<fkeyID>18A28B00-2CE2-E9E6-7D8E-635FAA1F5F91</fkeyID>
+</fkeys>
+</FKArc>

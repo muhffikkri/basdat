@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="EA7117B3-1729-D2EC-713B-80BD97E52CEC" name="Arc_1">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 07:29:40 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<entity>F6A4A9F5-6295-FFC5-246B-AF5A57AC3C2D</entity>
+<relations>
+<relationID>A5034493-75D2-58C4-7262-3E3D012D9FEE</relationID>
+<relationID>9BD0FCBA-6960-87E0-D851-1A98A1B6E8EB</relationID>
+</relations>
+</Arc>

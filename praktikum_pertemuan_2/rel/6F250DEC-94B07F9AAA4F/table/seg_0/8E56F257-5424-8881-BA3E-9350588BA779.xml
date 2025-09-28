@@ -1,0 +1,82 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8E56F257-5424-8881-BA3E-9350588BA779" name="asosiasi_umkm">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>922E97E4-081C-6CDC-6573-3947DFE9CEAB</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<abbreviation>asosiasi_umkm</abbreviation>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="asosiasi_id_asosiasi" id="02EA0893-998A-CBDC-BC10-9D99D35B8715">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>D68980C0-70DF-5F50-047A-D1CD24053127</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>13 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C7DAFEBF-6FB6-FE57-87E5-7A06BCBEE560" referredColumn="2E714CB6-3F60-B6EB-1D07-302150487D77"/>
+</associations>
+</Column>
+<Column name="umkm_id_umkm" id="4E0A92A7-9966-8AF9-A386-D29725B08A27">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>BF4E37D1-5351-B54F-9463-3E7A5A925D2E</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E499FFD3-CD5F-7B32-C86F-25EB8A355928" referredColumn="6491DBB0-D018-71A4-6AC5-6974BC09F494"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B0DF76F4-5C5E-BE7B-27FF-7334DF8859F9" name="asosiasi_umkm_PK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:30 UTC</createdTime>
+<generatorID>55F9EF80-E193-0EEB-2F3F-F711D87D44B0</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02EA0893-998A-CBDC-BC10-9D99D35B8715"/>
+<colUsage columnID="4E0A92A7-9966-8AF9-A386-D29725B08A27"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7BDAE2A4-2577-B147-7B89-9F09092AF427" name="asosiasi_umkm_asosiasi_FK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>9EAF69BD-2A15-32E1-4BBE-B023425044CF</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="02EA0893-998A-CBDC-BC10-9D99D35B8715"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="67A0FF23-ABC3-3710-96D9-2BF4059A56C6" name="asosiasi_umkm_umkm_FK">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 08:02:31 UTC</createdTime>
+<generatorID>87041323-4AA8-941F-6802-F519F65CB88A</generatorID>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4E0A92A7-9966-8AF9-A386-D29725B08A27"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

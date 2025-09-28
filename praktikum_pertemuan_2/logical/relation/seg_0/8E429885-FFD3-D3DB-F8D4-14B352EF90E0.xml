@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_8" directorySegmentName="seg_0" id="8E429885-FFD3-D3DB-F8D4-14B352EF90E0">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 07:33:16 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<targetPk>A21601B6-6B32-97C5-F7A9-D14D2A610DF8</targetPk>
+<identifying>true</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>D5B1E8DC-069A-A528-32B1-E2F9B9132551</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>AB02FACD-4192-EE38-D884-9CDE460CC71F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

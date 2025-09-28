@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="dimiliki" directorySegmentName="seg_0" id="2DA4523D-904A-151F-E0EC-F9ABF12DD232">
+<createdBy>HP</createdBy>
+<createdTime>2025-09-22 07:12:50 UTC</createdTime>
+<ownerDesignName>praktikum_pertemuan_2</ownerDesignName>
+<engineerTo>
+<item key="6F250DEC-28EB-1374-781B-94B07F9AAA4F" value="true"/>
+</engineerTo>
+<sourcePk>BC49103F-B4BC-AB7B-3A20-F8F4EA9E0A1E</sourcePk>
+<targetPk>A21601B6-6B32-97C5-F7A9-D14D2A610DF8</targetPk>
+<identifying>true</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>*</sourceCardinality>
+<sourceEntity>E8AC4C7E-BB50-63D6-7A5E-78DEE690B347</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>AB02FACD-4192-EE38-D884-9CDE460CC71F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

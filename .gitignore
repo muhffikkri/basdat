@@ -12,3 +12,7 @@
 *.db-wal
 
 # End of https://www.toptal.com/developers/gitignore/api/database
+**/*.localz
+**/*.local
+**/*.git
+**/*.DS_Store
